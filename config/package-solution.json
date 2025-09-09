@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-first-webpart-client-side-solution",
+    "id": "c5971656-f83e-4bc1-81d9-e6ade5db3db7",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spfx-first-webpart description"
+      },
+      "longDescription": {
+        "default": "spfx-first-webpart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-first-webpart Feature",
+        "description": "The feature that activates elements of the spfx-first-webpart solution.",
+        "id": "b06d94d4-43cf-4e1d-910a-cb5d404eddd1",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-first-webpart.sppkg"
+  }
+}

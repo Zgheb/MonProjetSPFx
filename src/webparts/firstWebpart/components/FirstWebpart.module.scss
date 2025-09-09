@@ -1,0 +1,60 @@
+.firstWebpart {
+  padding: 15px;
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+.statusBoard {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  overflow-x: auto; /* scroll horizontal si trop de colonnes */
+  padding-bottom: 10px;
+}
+
+.statusColumn {
+  flex: 1;
+  min-width: 220px;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.statusColumn h4 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  text-align: center;
+  color: #333;
+  border-bottom: 2px solid #e6e6e6;
+  padding-bottom: 5px;
+}
+
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  background-color: #f1f5f9;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.card b {
+  color: #222;
+}
